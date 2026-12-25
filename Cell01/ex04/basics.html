@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basics</title>
+  <style>
+    body {
+      background-color: pink;
+      margin: 0;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: white;
+      text-align: center;
+      font-size: 48px;
+      margin-bottom: 32px;
+    }
+    .shops {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+    .shop-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      max-width: 360px;
+    }
+    .shop-item img {
+      width: 320px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .shop-item a {
+      color: #111;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #222;
+      width: 100%;
+      margin: 24px 0;
+    }
+    footer {
+      text-align: right;
+      font-style: italic;
+      font-family: monospace;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>&hearts; Shop Basics &hearts;</h1>
+
+  <div class="shops">
+    <div class="shop-item">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="Online Shop 1">
+      <a href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">Amazon</a>
+    </div>
+    <div class="shop-item">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Online Shop 2">
+      <a href="https://www.ebay.com" target="_blank" rel="noopener noreferrer">eBay</a>
+    </div>
+  </div>
+
+  <hr>
+
+  <footer>&copy; nnuchana 2026</footer>
+</body>
+</html>
