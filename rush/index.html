@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sunday Bar</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#story">The Sunday Bar</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#story">Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#planner">Order &amp; Table</a>
+    </nav>
+    <button id="theme-toggle" class="ghost-btn" type="button">Dark mode</button>
+  </header>
+
+  <main class="container">
+    <section id="story" class="hero">
+      <div>
+        <span class="badge">Slow Morning Cafe</span>
+        <h1>The Sunday Bar</h1>
+        <p>Sunday only: 8.00 - 14.00</p>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+        alt="Coffee cup on a wooden cafe table in morning light"
+      >
+    </section>
+
+    <section id="menu" class="section">
+      <div class="section-head">
+        <h2>Sunday Menu</h2>
+        <div class="filters" role="group" aria-label="Filter menu">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="coffee">Coffee</button>
+          <button class="filter-btn" type="button" data-filter="non-coffee">Non-Coffee</button>
+          <button class="filter-btn" type="button" data-filter="pastry">Pastry</button>
+        </div>
+      </div>
+      <div id="menu-grid" class="menu-grid"></div>
+    </section>
+
+    <section id="planner" class="section">
+      <div class="section-head">
+        <h2>Pre-Order &amp; Table Booking</h2>
+      </div>
+      <div class="planner-grid">
+        <div class="panel">
+          <h3>Selected Items</h3>
+          <ul id="order-list" class="order-list"></ul>
+          <div id="order-total" class="order-total">Total: 0 THB</div>
+        </div>
+        <form id="booking-form" class="panel booking-form">
+          <h3>Reserve a Corner</h3>
+          <label>
+            Guest Name
+            <input id="guest-name" type="text" placeholder="Your name">
+          </label>
+          <label>
+            Arrival Window
+            <select id="time-slot">
+              <option value="09:00">09:00</option>
+              <option value="11:30">11:30</option>
+              <option value="14:00">14:00</option>
+            </select>
+          </label>
+          <button class="primary-btn" type="submit">Confirm booking</button>
+          <p id="booking-status" class="status-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    The Sunday Bar — Rush Project.
+  </footer>
+</body>
+</html>
